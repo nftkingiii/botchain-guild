@@ -19,7 +19,7 @@
     "lucide-react": "^0.468.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "viem": "^2.38.0",
+    "viem": "^2.58.10",
     "vite": "^6.3.5"
   },
   "devDependencies": {
